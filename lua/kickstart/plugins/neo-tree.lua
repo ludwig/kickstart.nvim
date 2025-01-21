@@ -8,6 +8,7 @@ vim.pack.add {
 }
 
 vim.keymap.set('n', '\\', '<Cmd>Neotree reveal<CR>', { desc = 'NeoTree reveal', silent = true })
+vim.keymap.set('n', '<Leader>n', '<Cmd>Neotree toggle<CR>', { desc = 'NeoTree toggle' })
 
 require('neo-tree').setup {
   filesystem = {
